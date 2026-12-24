@@ -1,0 +1,33 @@
+/* PrintEmini guide pages (2026-12-16) */
+.pm-guide{--surface:#f5f8ff;--border:#dce6f9;--text:#162033;--muted:#4b5b76;--royal:#1d4ed8;--royal-dark:#1e3a8a;
+ max-width:860px;margin:0 auto;padding:28px 20px 56px;background:#fff;color:var(--text);line-height:1.68;font-size:16px;
+ font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.pm-guide *{box-sizing:border-box}
+.pm-guide p{margin:0 0 1em}
+.pm-guide a{color:var(--royal);text-decoration:underline;text-underline-offset:.15em}
+.pm-guide ul{list-style:disc;padding-left:20px;margin:0 0 1em}
+.pm-guide li{margin-bottom:6px}
+.pm-guide h1,.pm-guide h2,.pm-guide h3{font-weight:700}
+.pm-guide .crumb{font-size:14px;color:var(--muted);margin-bottom:12px}
+.pm-guide .crumb a{color:var(--royal);text-decoration:none}
+.pm-guide .badge{display:inline-block;background:#e8efff;color:var(--royal-dark);font-weight:600;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.pm-guide h1{font-size:32px;line-height:1.25;margin:0 0 12px;color:#0f172a}
+.pm-guide .pm-updated{margin:0 0 20px}
+.pm-guide .hero-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);display:block;margin:16px 0 26px;background:#eef3fb}
+.pm-guide .quick-box{background:var(--surface);border-left:4px solid var(--royal);padding:18px 22px;border-radius:10px;margin-bottom:28px}
+.pm-guide .quick-box h2{margin:0 0 10px;font-size:20px;color:var(--royal-dark)}
+.pm-guide .quick-box ul{margin:0;padding-left:20px}
+.pm-guide h2{font-size:24px;line-height:1.3;margin:32px 0 12px;color:#0f172a}
+.pm-guide .step-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.pm-guide .step-card h3{margin:0 0 8px;font-size:18px;color:var(--royal-dark)}
+.pm-guide .step-card p{margin:0}
+.pm-guide .verify-box{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;padding:16px 20px;margin:26px 0}
+.pm-guide .verify-box h2{margin-top:0}
+.pm-guide .faq-item{border-bottom:1px solid var(--border);padding:14px 0}
+.pm-guide .faq-item h3{margin:0 0 6px;font-size:17px;color:#0f172a}
+.pm-guide .faq-item p{margin:0;color:var(--muted)}
+.pm-guide .pm-video iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px}
+.pm-guide .pm-video a{display:inline-block;margin-top:8px}
+.pm-guide .cta-box{margin-top:34px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+.pm-guide .cta-box h2{margin-top:0}
+.pm-guide .cta-box a{display:inline-block;margin-top:8px;background:var(--royal);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}

@@ -1,0 +1,34 @@
+/* Printemini (2026-12-13): country landing pages /us/, /ca/, /uk/, /au/. Builds on pm-pages-20261211.css (.pp). */
+.pc-cta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.3rem 0 0}
+.pp .pc-cta .pp-btn{margin-top:0}
+.pp .pp-btn.pc-alt{background:#fff;color:#175787;border:1px solid #9fbdd2}
+.pp .pp-btn.pc-alt:hover{border-color:#175787}
+.pc-switch-label{font:500 .8rem 'IBM Plex Mono',monospace;color:#4f6b80;margin:1.8rem 0 .55rem;text-transform:uppercase;letter-spacing:.08em}
+.pp .pc-switch{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.pp .pc-switch a{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #bdcfdc;background:#fff;color:#2b4b63;border-radius:2rem;padding:.5rem .95rem;font-weight:650;font-size:.92rem;text-decoration:none}
+.pp .pc-switch a:hover{border-color:#315e80}
+.pp .pc-switch a[aria-current="page"]{background:#102e47;color:#fff;border-color:#102e47}
+.pc-switch img{width:1.25rem;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.pc-big{display:block;font:700 clamp(1.6rem,3vw,2.1rem)/1.1 Sora,sans-serif;color:#0e2236;letter-spacing:-.03em;margin:.1rem 0 .45rem}
+.pp .pc-models{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.6rem 0 .8rem}
+.pp .pc-models li{margin:0;border:1px solid #cfe0eb;background:#fff;border-radius:2rem;padding:.2rem .75rem;font-size:.88rem;line-height:1.55}
+.pc-callback{scroll-margin-top:1.5rem}
+.pc-form{border:1px solid #cfe0eb;border-top:3px solid #4b8fb9;border-radius:0 0 1.2rem 1.2rem;background:#f4f8fb;padding:clamp(1.1rem,3vw,1.8rem);margin:1.2rem 0}
+.pc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1rem 1.1rem}
+.pc-form label{display:block;font-weight:650;color:#0e2236;margin:0 0 .35rem;font-size:.95rem}
+.pc-opt{font-weight:400;color:#4f6b80}
+.pc-form input,.pc-form select{width:100%;padding:.68rem .75rem;border:1px solid #acc4d3;border-radius:.6rem;background:#fff;color:#12334d;font:inherit;margin:0 0 .9rem}
+.pc-form :focus-visible{outline:3px solid #469bcb;outline-offset:2px}
+.pc-tel{display:flex;align-items:stretch}
+.pc-tel span{display:flex;align-items:center;padding:0 .75rem;border:1px solid #acc4d3;border-right:0;border-radius:.6rem 0 0 .6rem;background:#e3edf4;font-weight:650;color:#12334d;margin:0 0 .9rem;white-space:nowrap}
+.pc-tel span+input{border-radius:0 .6rem .6rem 0;min-width:0}
+.pc-tel span:empty{display:none}
+.pc-tel span:empty+input{border-radius:.6rem}
+.pp-body .pc-hint{font-size:.85rem;color:#496173;margin:-.55rem 0 .9rem;line-height:1.5}
+.pc-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pc-status{font-weight:600;margin:.9rem 0 0}
+.pp-body .pc-status[data-state="error"]{color:#942f24}
+.pp-body .pc-status[data-state="ok"]{color:#1b6b3a}
+.pc-sent .pc-grid,.pc-sent>.pc-hint,.pc-sent>button{display:none}
+.pc .pp-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.pc-grid,.pc .pp-cards{grid-template-columns:1fr}}

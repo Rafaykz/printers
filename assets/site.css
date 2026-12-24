@@ -1,0 +1,8 @@
+dialog.pe-dialog { width: min(92vw, 32rem); max-height: 85vh; overflow: auto; border: 1px solid #bfd7e8; border-radius: 1rem; padding: 1.5rem; background: white; color: #102b42; box-shadow: 0 18px 70px #12314a38; margin: auto; }
+dialog.pe-dialog::backdrop { background: #0e2236a6; }
+.pe-dialog h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.pe-dialog a { color: #175a93; }
+.pe-dialog .btn-primary { color: white; background: #175a93; }
+.pe-dialog .btn-close { float: right; }
+.pe-dialog .list-group-item { padding: .65rem .9rem; }
+button:focus-visible, a:focus-visible { outline: 3px solid #468dc6; outline-offset: 3px; }

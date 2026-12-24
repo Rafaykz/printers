@@ -1,0 +1,33 @@
+#pm-header-contact {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  max-width:100%;
+  color:#142f47;
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+  line-height:1.25;
+}
+#pm-header-contact .pmhc-links {display:grid;gap:2px;text-align:left}
+#pm-header-contact a {display:block;white-space:nowrap;text-decoration:none}
+#pm-header-contact .pmhc-phone {font-size:14px;font-weight:700;letter-spacing:.01em;color:#142f47}
+#pm-header-contact .pmhc-email {font-size:13px;font-weight:600;color:#175a93}
+#pm-header-contact a:hover,#pm-header-contact a:focus-visible {text-decoration:underline}
+#pm-header-contact a:focus-visible {outline:2px solid #1f6fb2;outline-offset:2px}
+#pm-header-contact .pmhc-flags {display:flex;align-items:center;gap:4px}
+#pm-header-contact .pmhc-flags img {
+  display:block;width:24px;height:18px;max-width:none;margin:0;padding:0;
+  border-radius:2px;box-shadow:0 0 0 1px rgba(21,49,73,.16);
+}
+header nav > #pm-header-contact {margin-inline-start:auto}
+header.pmhc-ready [data-testid="header-phone-cta"],header.pmhc-ready [data-testid="header-phone-icon"],
+header.pmhc-ready .pmhc-original {display:none!important}
+header.pmhc-compact #pm-header-contact {
+  display:flex;width:100%;justify-content:center;padding:5px 12px 7px;
+  box-sizing:border-box;border-top:1px solid #dce8f1;background:#f5faff;
+}
+@media(max-width:639px) {
+  header nav > #pm-header-contact {
+    flex-basis:100%;margin:0;justify-content:center;
+    padding-block-start:6px;border-top:1px solid #dce8f1;
+  }
+}

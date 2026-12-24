@@ -1,0 +1,25 @@
+.pp{background:#fff;color:#102c44;font-family:'Plus Jakarta Sans',sans-serif}.pp *{box-sizing:border-box}
+.pp-w{max-width:980px;margin:auto;padding-inline:clamp(1.2rem,5vw,3rem)}
+.pp-hero{background:#eef5fa;padding-block:2rem clamp(2.5rem,5vw,4rem)}
+.pp-crumb{display:flex;gap:.6rem;font-size:.85rem;color:#3f5c70;margin-bottom:clamp(1.4rem,3vw,2.6rem)}
+.pp a{color:#12588b;text-decoration:underline;text-underline-offset:.22em}
+.pp h1,.pp h2,.pp h3{font-family:Sora,sans-serif;letter-spacing:-.04em;font-weight:650;color:#0e2236}
+.pp h1{font-size:clamp(2.3rem,5.5vw,4.2rem);line-height:1.04;margin:0 0 1rem}
+.pp-lead{font-size:clamp(1.02rem,1.5vw,1.2rem);max-width:60ch;color:#405a6e;line-height:1.7}
+.pp-meta{font:500 .8rem 'IBM Plex Mono',monospace;color:#4f6b80;margin-top:1rem}
+.pp-body{padding-block:clamp(2.2rem,5vw,4rem)}
+.pp-body h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.2;margin:2.4rem 0 .7rem}
+.pp-body h2:first-child{margin-top:0}
+.pp-body h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
+.pp-body p,.pp-body li{line-height:1.75;color:#33506a}.pp-body p{margin:.7rem 0}
+.pp-body ul,.pp-body ol{padding-left:1.3rem;margin:.8rem 0}.pp-body ul{list-style:disc}.pp-body ol{list-style:decimal}.pp-body li{margin:.4rem 0}
+.pp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem;margin:1.4rem 0}
+.pp-cards>div{border:1px solid #cfe0eb;border-top:3px solid #4b8fb9;border-radius:0 0 1rem 1rem;background:#f4f8fb;padding:1.2rem 1.2rem 1rem}
+.pp-cards h3{margin-top:0}
+.pp-note{background:#0e263a;color:#d4e5f1;border-radius:1.2rem;padding:1.4rem 1.5rem;margin:2rem 0}.pp-note p{color:#d4e5f1}.pp-note a{color:#a6d8ff}.pp-note strong{color:#fff}
+.pp details{border-top:1px solid #cddfe9;padding:1rem 0}.pp details:last-of-type{border-bottom:1px solid #cddfe9}
+.pp summary{cursor:pointer;font:600 1.08rem/1.4 Sora,sans-serif;color:#0e2236}
+.pp .pp-btn{display:inline-block;background:#175787;color:#fff;text-decoration:none;font-weight:650;border-radius:2rem;padding:.8rem 1.3rem;margin-top:.6rem;border:0;cursor:pointer;font-size:1rem}
+.pp table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}.pp th,.pp td{text-align:left;padding:.65rem .7rem;border-bottom:1px solid #d6e4ee;vertical-align:top;color:#33506a}.pp th{color:#0e2236;font-family:Sora,sans-serif;font-weight:600}
+.pp-cols{columns:2 260px;column-gap:2.5rem}.pp-cols ul{margin-top:.3rem}
+@media(max-width:640px){.pp table{display:block;overflow-x:auto}}

@@ -1,0 +1,28 @@
+/* Scoped callback component: no changes to the rest of the website theme. */
+.pe-guide-callback-cta{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap;max-width:1050px;margin:2rem auto 2.4rem;padding:clamp(1.25rem,3vw,2rem);background:linear-gradient(115deg,#fff,#e0effb)!important;border:1px solid #c8dfef;border-radius:1.3rem;box-shadow:0 16px 36px -28px #164e7b;color:#102b42}
+.pe-guide-callback-cta h2{margin:0 0 .5rem!important;color:#102b42!important;font:700 clamp(1.3rem,2.2vw,1.8rem)/1.2 'Sora',system-ui,sans-serif;letter-spacing:-.025em}
+.pe-guide-callback-cta p{margin:0!important;color:#3b5469!important;line-height:1.6}
+button.pe-guide-callback-btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:46px;padding:.8rem 1.35rem;border:0!important;border-radius:.75rem;background:#1769ad!important;color:#fff!important;font:700 1rem/1.35 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer;text-decoration:none!important;box-shadow:0 10px 20px -14px #0b416c;transition:background .18s,transform .18s}
+button.pe-guide-callback-btn:hover{background:#105486!important;transform:translateY(-1px)}
+button.pe-guide-callback-btn:focus-visible,#pe-guide-callback :focus-visible{outline:3px solid #4a9ee7;outline-offset:3px}
+button.pe-guide-callback-btn:disabled{opacity:.65;cursor:wait;transform:none}
+#pe-guide-callback{position:fixed;inset:0;margin:auto;width:min(34rem,calc(100% - 1.5rem));max-height:calc(100dvh - 1.5rem);padding:0;overflow:auto;overscroll-behavior:contain;background:#fff;color:#12324b;border:1px solid #c2d7e4;border-radius:1.3rem;font:400 1rem/1.45 'Plus Jakarta Sans',system-ui,sans-serif;box-shadow:0 24px 80px #081e3760;z-index:2147483646}
+#pe-guide-callback:not([open]),#pe-guide-callback [hidden]{display:none!important}
+#pe-guide-callback::backdrop{background:rgba(8,28,46,.55);backdrop-filter:blur(3px)}
+#pe-guide-callback *{box-sizing:border-box}
+#pe-guide-callback .pe-gc-head{position:relative;padding:1.45rem 3.5rem 1.25rem 1.45rem;background:linear-gradient(115deg,#113451,#1769ad);color:#fff}
+#pe-guide-callback h2{margin:0!important;font:700 clamp(1.5rem,5vw,2rem)/1.2 Sora,system-ui,sans-serif;color:#fff!important}
+#pe-guide-callback .pe-gc-head p{margin:.45rem 0 0!important;color:#e4f1fc!important;font-size:.92rem}
+#pe-guide-callback .pe-gc-close{position:absolute;top:.65rem;right:.65rem;width:44px;height:44px;border:0;background:transparent;color:white;font:400 1.7rem/1 system-ui;cursor:pointer;border-radius:.6rem}
+#pe-guide-callback form,#pe-guide-callback #pe-gc-done{padding:1.25rem 1.45rem 1.5rem;margin:0;background:#fff}
+#pe-guide-callback .pe-gc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+#pe-guide-callback label{display:block;margin:0 0 .8rem;color:#12324b;font-size:.9rem;font-weight:650}
+#pe-guide-callback input,#pe-guide-callback select,#pe-guide-callback textarea{display:block;width:100%;min-height:44px;padding:.6rem .7rem;margin:.35rem 0 0;border:1px solid #acc4d3;background:#fff;color:#12324b;border-radius:.55rem;font:400 .95rem/1.4 system-ui,sans-serif}
+#pe-guide-callback textarea{resize:vertical;min-height:68px}
+#pe-guide-callback .pe-gc-privacy{font-size:.8rem;color:#456073;line-height:1.55;margin:.2rem 0 1rem}
+#pe-guide-callback .pe-gc-privacy a{color:#155f99;text-decoration:underline}
+#pe-gc-error{margin:.4rem 0 .8rem;color:#a12621;font-size:.9rem}
+#pe-guide-callback .pe-gc-send,#pe-guide-callback .pe-gc-continue{width:100%}
+#pe-guide-callback #pe-gc-done h3{color:#12324b;margin:0 0 .5rem}
+@media(max-width:560px){.pe-guide-callback-cta{margin:1.5rem .9rem 2rem}.pe-guide-callback-cta .pe-guide-callback-btn{width:100%}#pe-guide-callback .pe-gc-grid{grid-template-columns:1fr;gap:0}#pe-guide-callback form{padding:1rem}}
+@media(prefers-reduced-motion:reduce){button.pe-guide-callback-btn{transition:none}button.pe-guide-callback-btn:hover{transform:none}}

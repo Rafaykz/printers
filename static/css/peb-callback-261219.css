@@ -1,0 +1,69 @@
+/* PrintEmini brand banner callback */
+#peb-top[data-brand="hp"]{--call-start:#082f80;--call-mid:#064bd8;--call-end:#0374dc;--phone:#075ada}
+#peb-top[data-brand="epson"]{--call-start:#073f50;--call-mid:#006963;--call-end:#00836e;--phone:#006959}
+#peb-top[data-brand="canon"]{--call-start:#7c0e26;--call-mid:#bc1536;--call-end:#da3740;--phone:#c32136}
+#peb-top[data-brand="brother"]{--call-start:#201c69;--call-mid:#4535bd;--call-end:#6057da;--phone:#433ac4}
+#root #peb-top .peb-actions{gap:10px 22px}
+#root #peb-top .peb-actions a{min-height:40px}
+#root #peb-top .peb-actions .peb-call{
+ position:relative;isolation:isolate;overflow:hidden;
+ display:flex;justify-content:space-between;align-items:center;
+ gap:.55em;width:340px;max-width:100%;min-height:3.66em;
+ border-radius:1.08em;padding:.6em 1.36em .6em .86em;
+ color:white;font-size:1.09375rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;
+ background:linear-gradient(#ffffff42,#ffffff0e 5%,#ffffff00 65%,#0119402b),
+   linear-gradient(80deg,var(--call-start),var(--call-mid) 56%,var(--call-end));
+ box-shadow:0 5px 13px #0b265429;box-shadow:0 5px 13px color-mix(in srgb,var(--call-start) 24%,transparent);
+ transition:transform .19s ease,box-shadow .19s ease;
+ -webkit-tap-highlight-color:transparent;touch-action:manipulation
+}
+#root #peb-top .peb-actions .peb-call:hover{filter:none;color:#fff;transform:translateY(-2px)}
+#root #peb-top .peb-actions .peb-call:active{transform:scale(.978);transition-duration:.075s}
+#root #peb-top .peb-call>*{position:relative;pointer-events:none}
+#root #peb-top .peb-call .peb-handset{
+ display:grid;place-items:center;flex:none;width:2.42em;height:2.42em;border-radius:50%;background:white;color:var(--phone);
+ box-shadow:0 0 0 .2em #ffffff22,0 0 0 .25em #ffffff40
+}
+#root #peb-top .peb-handset svg{width:1.36em;height:1.36em;fill:currentColor}
+#root #peb-top .peb-call .peb-call-arrow{width:1.37em;height:1.37em;flex:none;fill:none;stroke:currentColor}
+#root #peb-top .peb-call .peb-label{flex:1;text-align:center;white-space:normal;text-wrap:balance}
+@media(min-width:761px) and (max-width:1070px){
+ #root #peb-top .peb-actions{gap:5px 15px}
+ #root #peb-top .peb-actions .peb-call{font-size:1rem;width:305px}
+}
+@media(max-width:540px),(min-width:761px) and (max-width:940px){
+ #root #peb-top .peb-actions{flex-direction:column;align-items:center;gap:3px;margin-bottom:0}
+ #root #peb-top .peb-actions .peb-call{width:min(100%,365px);font-size:clamp(.94rem,4.5vw,1.09375rem)}
+ #root #peb-top .peb-actions a.peb-text{font-size:.94rem;gap:7px;min-height:44px}
+}
+@media(max-width:355px){
+ #root #peb-top .peb-actions .peb-call{padding-inline:.78em 1em;gap:.38em}
+}
+@media(prefers-reduced-motion:no-preference){
+ #root #peb-top .peb-call::before,#root #peb-top .peb-call::after,
+ #root #peb-top .peb-handset::before,#root #peb-top .peb-handset::after{
+  content:"";position:absolute;pointer-events:none;opacity:0
+ }
+ #root #peb-top .peb-call::before{
+  inset:-70% auto -70% -50%;width:40%;
+  background:linear-gradient(90deg,transparent 0%,#ffffff0d 38%,#ffffff27 66%,transparent);
+  animation:peb-call-sheen 4s linear infinite
+ }
+ #root #peb-top .peb-call::after{
+  top:50%;right:10%;width:1em;height:1em;border-radius:50%;
+  background:white;transform:translate(50%,-50%) scale(34);transition:opacity .55s,transform .55s
+ }
+ #root #peb-top .peb-call:active::after{opacity:.24;transform:translate(50%,-50%) scale(1.8);transition:none}
+ #root #peb-top .peb-handset::before,#root #peb-top .peb-handset::after{
+  inset:-.1em;border:1px solid #ffffffa6;box-shadow:inset 0 0 0 .12em #ffffff20;
+  border-radius:50%;animation:peb-call-wave 4s ease-out infinite
+ }
+ #root #peb-top .peb-handset::after{animation-delay:.36s}
+ #root #peb-top .peb-handset svg{animation:peb-call-ring 4s ease-in-out infinite}
+ #root #peb-top .peb-call-arrow{animation:peb-call-nudge 4s ease-in-out infinite}
+}
+@keyframes peb-call-wave{0%{opacity:0;transform:scale(1)}4%{opacity:.85}31%,100%{opacity:0;transform:scale(2.14)}}
+@keyframes peb-call-ring{0%,24%,100%{transform:rotate(0)}3%,18%{transform:rotate(7deg)}6%,16%{transform:rotate(-13deg)}8.5%,13.5%{transform:rotate(15deg)}11%{transform:rotate(-15deg)}21%{transform:rotate(-4deg)}}
+@keyframes peb-call-sheen{0%,11%{opacity:0;transform:translateX(0) skewX(-20deg)}16%,46%{opacity:1}50%,100%{opacity:0;transform:translateX(415%) skewX(-20deg)}}
+@keyframes peb-call-nudge{0%,28%,49%,100%{transform:translateX(0)}38.5%{transform:translateX(4px)}}
+@media(forced-colors:active){#root #peb-top .peb-actions .peb-call{border:2px solid ButtonText}}
